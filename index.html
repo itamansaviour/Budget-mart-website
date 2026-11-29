@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f4">
+  <meta name="description" content="Budget Mart & Beauty Hub — authentic beauty, skincare, fragrance and everyday essentials. Visit us in Ujemen, Ekpoma or order on WhatsApp.">
+  <title>Budget Mart & Beauty Hub | Beauty & Everyday Essentials</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--ink:#20201e;--muted:#77756f;--paper:#f8f7f4;--white:#fff;--line:#e8e5df;--sage:#dfe5dc;--deep:#303a32}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",Arial,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+    .topline{background:var(--deep);color:#f8f7f4;text-align:center;padding:10px 16px;font-size:11px;letter-spacing:.15em;text-transform:uppercase}
+    header{padding:26px 0;border-bottom:1px solid var(--line)}
+    .nav{display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{font-size:12px;letter-spacing:.2em;font-weight:700;line-height:1.65;text-transform:uppercase}
+    .brand span{display:block;font-size:9px;font-weight:500;letter-spacing:.34em;color:var(--muted)}
+    .brand-logo{display:inline-flex;align-items:center;max-width:190px}
+    .brand-logo img{display:block;width:100%;max-height:68px;object-fit:contain;object-position:left center}
+    .navlinks{display:flex;gap:28px;color:#55534e;font-size:12px}
+    .navlinks a:hover{color:#111}
+    .navcta{border:1px solid var(--ink);padding:12px 18px;font-size:11px;letter-spacing:.08em;text-transform:uppercase}
+    .hero{display:grid;grid-template-columns:1.03fr .97fr;min-height:590px;align-items:center;gap:5.5% ;padding:62px 0 72px}
+    .eyebrow{font-size:10px;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);font-weight:700}
+    h1,h2,h3,p{margin-top:0}
+    h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(48px,6vw,76px);line-height:1.04;font-weight:500;letter-spacing:-.035em;margin:22px 0}
+    .hero p{font-size:15px;line-height:1.9;color:#68665f;max-width:470px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 22px;font-size:11px;letter-spacing:.1em;text-transform:uppercase;font-weight:700;transition:.2s}
+    .btn-dark{background:var(--deep);color:white;border:1px solid var(--deep)}
+    .btn-dark:hover{background:#1f2922}
+    .btn-light{border:1px solid #c9c6bf}
+    .hero-art{position:relative;min-height:500px;background:#e8e7e1;overflow:hidden}
+    .hero-art img{width:100%;height:500px;object-fit:cover;display:block;filter:saturate(.75)}
+    .art-note{position:absolute;bottom:22px;left:22px;background:rgba(248,247,244,.94);padding:17px 20px;font-size:10px;letter-spacing:.15em;text-transform:uppercase}
+    .intro{background:var(--white);padding:82px 0;text-align:center;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .intro h2,.section-head h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(34px,4vw,48px);font-weight:500;line-height:1.15;margin:16px auto}
+    .intro p{max-width:690px;margin:0 auto;color:var(--muted);font-size:14px;line-height:1.95}
+    .offer{padding:86px 0}
+    .section-head{text-align:center;margin-bottom:42px}
+    .section-head p{color:var(--muted);font-size:13px}
+    .categories{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+    .category{background:var(--paper);padding:28px 22px;min-height:145px}
+    .category .num{font-size:10px;color:#99958c;letter-spacing:.15em}
+    .category h3{font-family:"Playfair Display",Georgia,serif;font-size:22px;font-weight:500;margin:22px 0 0}
+    .promise{background:var(--sage);padding:72px 0}
+    .promise-inner{display:grid;grid-template-columns:1fr 1fr;gap:10%;align-items:center}
+    .promise h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(34px,4vw,48px);font-weight:500;line-height:1.15;margin:15px 0}
+    .promise p{color:#5f665e;font-size:14px;line-height:1.9}
+    .promise-list{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .promise-item{border-top:1px solid #bfc9bd;padding-top:15px}
+    .promise-item strong{display:block;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px}
+    .promise-item span{font-size:12px;line-height:1.7;color:#626960}
+    .visit{padding:88px 0}
+    .visit-card{background:var(--white);border:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr}
+    .visit-copy{padding:54px}
+    .visit-copy h2{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:42px;line-height:1.12;margin:15px 0 22px}
+    .visit-copy p{font-size:14px;line-height:1.9;color:var(--muted)}
+    .address{margin:25px 0;padding-top:20px;border-top:1px solid var(--line);font-size:13px;line-height:1.8}
+    .address strong{display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:7px}
+    .visit-image{min-height:390px;background:#e5e4dc}
+    .visit-image img{width:100%;height:100%;min-height:390px;object-fit:cover;display:block}
+    footer{background:#252b26;color:#f8f7f4;padding:36px 0}
+    .foot{display:flex;justify-content:space-between;align-items:center;gap:24px}
+    .foot .brand span{color:#b9b9b1}
+    .foot .brand-logo img{max-height:62px;filter:brightness(0) invert(1)}
+    .foot p{font-size:11px;color:#c4c5bd;margin:0}
+    .whatsapp-float{position:fixed;right:22px;bottom:22px;z-index:10;background:#25372b;color:white;padding:15px 19px;border-radius:2px;font-size:11px;letter-spacing:.08em;text-transform:uppercase;box-shadow:0 8px 30px #0002}
+    @media(max-width:760px){
+      .wrap{width:min(100% - 32px,560px)}
+      .navlinks{display:none}
+      header{padding:20px 0}
+      .navcta{padding:10px 12px;font-size:9px}
+      .hero{grid-template-columns:1fr;padding:48px 0 54px;gap:34px}
+      .hero-art,.hero-art img{min-height:350px;height:350px}
+      .intro{padding:62px 0}
+      .offer{padding:64px 0}
+      .categories{grid-template-columns:repeat(2,1fr)}
+      .category{min-height:128px;padding:22px 16px}
+      .category h3{font-size:19px}
+      .promise{padding:60px 0}
+      .promise-inner{grid-template-columns:1fr;gap:28px}
+      .visit{padding:60px 0}
+      .visit-card{grid-template-columns:1fr}
+      .visit-copy{padding:34px 26px}
+      .visit-copy h2{font-size:36px}
+      .visit-image,.visit-image img{min-height:260px;height:260px}
+      .foot{align-items:flex-start;flex-direction:column}
+      .whatsapp-float{right:12px;bottom:12px;padding:13px 15px}
+    }
+  </style>
+</head>
+<body>
+  <div class="topline">Authentic beauty · Everyday essentials · Shop with confidence</div>
+  <header>
+    <div class="wrap nav">
+      <a class="brand brand-logo" href="#" aria-label="Budget Mart & Beauty Hub home"><img src="budget-mart-logo.jpeg" alt="Budget Mart & Beauty Hub logo"></a>
+      <nav class="navlinks" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#offerings">What we offer</a><a href="#visit">Find us</a>
+      </nav>
+      <a class="navcta" href="https://wa.me/message/UU6PP6IDHHCJI1" target="_blank" rel="noopener">WhatsApp us ↗</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap hero">
+      <div>
+        <div class="eyebrow">Welcome to Budget Mart & Beauty Hub</div>
+        <h1>Everyday essentials.<br><em>Elevated.</em></h1>
+        <p>Your destination for authentic beauty, skincare and everyday essentials. Discover a thoughtful mix of trusted favourites and feel-good finds, with friendly service whenever you shop.</p>
+        <div class="actions">
+          <a class="btn btn-dark" href="https://wa.me/message/UU6PP6IDHHCJI1" target="_blank" rel="noopener">Order on WhatsApp ↗</a>
+          <a class="btn btn-light" href="#about">Discover our store</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1200&q=85" alt="Elegant skincare and beauty products arranged on a clean surface">
+        <div class="art-note">A little care, every day</div>
+      </div>
+    </section>
+
+    <section class="intro" id="about">
+      <div class="wrap">
+        <div class="eyebrow">A little about us</div>
+        <h2>Good finds. Genuine care.</h2>
+        <p>At Budget Mart & Beauty Hub, we bring beauty and everyday shopping together in one welcoming place. From skincare essentials to fragrances and daily must-haves, our focus is on authentic products, quality choices and a shopping experience you can feel good about.</p>
+      </div>
+    </section>
+
+    <section class="offer" id="offerings">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">Explore our world</div>
+          <h2>Something for every day</h2>
+          <p>Thoughtfully selected essentials across beauty, care and lifestyle.</p>
+        </div>
+        <div class="categories">
+          <div class="category"><span class="num">01 / BEAUTY</span><h3>Skincare</h3></div>
+          <div class="category"><span class="num">02 / BEAUTY</span><h3>Korean Beauty</h3></div>
+          <div class="category"><span class="num">03 / SCENT</span><h3>Fragrances</h3></div>
+          <div class="category"><span class="num">04 / CARE</span><h3>Haircare</h3></div>
+          <div class="category"><span class="num">05 / BEAUTY</span><h3>Makeup & Lip Care</h3></div>
+          <div class="category"><span class="num">06 / DAILY</span><h3>Personal Care</h3></div>
+          <div class="category"><span class="num">07 / FAMILY</span><h3>Kid Care</h3></div>
+          <div class="category"><span class="num">08 / EVERYDAY</span><h3>Everyday Essentials</h3></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="promise">
+      <div class="wrap promise-inner">
+        <div>
+          <div class="eyebrow">The Budget Mart difference</div>
+          <h2>Shop confidently.<br>Feel taken care of.</h2>
+          <p>We believe everyday shopping should feel easy and reassuring. We focus on authentic products, helpful service and a welcoming experience—whether you're visiting us in person or reaching out from elsewhere in Nigeria.</p>
+        </div>
+        <div class="promise-list">
+          <div class="promise-item"><strong>Authenticity first</strong><span>Genuine products you can shop for with confidence.</span></div>
+          <div class="promise-item"><strong>Beauty & beyond</strong><span>A considered mix of beauty, care and daily essentials.</span></div>
+          <div class="promise-item"><strong>Friendly service</strong><span>We're happy to help you find what you're looking for.</span></div>
+          <div class="promise-item"><strong>Here for you</strong><span>Visit our store or connect with us on WhatsApp.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="visit" id="visit">
+      <div class="wrap">
+        <div class="visit-card">
+          <div class="visit-copy">
+            <div class="eyebrow">Visit us in Ekpoma</div>
+            <h2>Your next favourite find is closer than you think.</h2>
+            <p>Stop by our store or send us a message on WhatsApp. We'd love to welcome you.</p>
+            <div class="address"><strong>Find our store</strong>Directly opposite Club Pave,<br>Ujemen, Ekpoma, Edo State, Nigeria.</div>
+            <a class="btn btn-dark" href="https://wa.me/message/UU6PP6IDHHCJI1" target="_blank" rel="noopener">Chat with us on WhatsApp ↗</a>
+          </div>
+          <div class="visit-image">
+            <img src="https://images.unsplash.com/photo-1607082349566-187342175e2f?auto=format&fit=crop&w=1200&q=85" alt="Carefully arranged shopping and lifestyle essentials">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap foot">
+      <div class="brand brand-logo"><img src="budget-mart-logo.jpeg" alt="Budget Mart & Beauty Hub logo"></div>
+      <p>Authentic beauty. Everyday essentials. © <span id="year">2026</span> Budget Mart & Beauty Hub.</p>
+    </div>
+  </footer>
+  <a class="whatsapp-float" href="https://wa.me/message/UU6PP6IDHHCJI1" target="_blank" rel="noopener" aria-label="Order on WhatsApp">WhatsApp ↗</a>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
