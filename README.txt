@@ -1,6 +1,6 @@
 BUDGET MART & BEAUTY HUB — WHATSAPP SKINCARE LANDING PAGE
 
-Extract this ZIP. Upload these six files to the ROOT of your existing GitHub repository:
+Upload these files to the ROOT of your GitHub repository:
 - index.html
 - budget-mart-logo.jpeg
 - cleanse.jpg
@@ -8,9 +8,9 @@ Extract this ZIP. Upload these six files to the ROOT of your existing GitHub rep
 - moisturize.jpg
 - sunscreen.jpg
 
-The page uses your existing WhatsApp ordering link:
+Keep all files together in the repository root so the photos load.
+All order and enquiry links open your WhatsApp:
 https://wa.me/message/UU6PP6IDHHCJI1
 
-All order buttons open WhatsApp. Customers are asked to message you to confirm availability and pricing. No online payment or live-stock system is included.
-
-GitHub Pages should remain set to: Deploy from a branch → main → /(root).
+Customers should message to confirm current stock and prices.
+GitHub Pages: Deploy from a branch → main → /(root).

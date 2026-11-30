@@ -25,7 +25,7 @@
     .nav-right a:not(.nav-btn):hover{color:#111}
     .nav-btn,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--green);color:white;padding:15px 21px;font-size:10px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;transition:.2s}
     .nav-btn:hover,.btn:hover{background:#1e2a21}
-    .hero{display:grid;grid-template-columns:1fr .9fr;gap:7%;align-items:center;padding:70px 0 78px}
+    .hero{display:grid;grid-template-columns:1fr;gap:0;align-items:center;padding:70px 0 78px}
     .eyebrow{font-size:10px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
     h1,h2,h3,p{margin-top:0}
     h1{font-family:"Playfair Display",Georgia,serif;font-size:clamp(48px,6vw,78px);line-height:1.02;font-weight:500;letter-spacing:-.035em;margin:22px 0}
@@ -43,15 +43,6 @@
     .routine{padding:82px 0}
     .section-head{text-align:center;margin-bottom:40px}
     .section-head p{color:var(--muted);font-size:13px;line-height:1.8}
-    .cards{display:grid;grid-template-columns:repeat(2,1fr);gap:24px}
-    .card{background:#fff;border:1px solid var(--line);display:flex;flex-direction:column}
-    .card-photo{background:#e6e4de;padding:12px}
-    .card-photo img{display:block;width:100%;aspect-ratio:3/4;object-fit:cover}
-    .card-copy{padding:24px 25px 26px;display:flex;flex-direction:column;align-items:flex-start;flex:1}
-    .step{font-size:9px;color:#8b8d84;letter-spacing:.18em;font-weight:700}
-    .card h3{font-family:"Playfair Display",Georgia,serif;font-size:30px;font-weight:500;margin:10px 0}
-    .card p{color:var(--muted);font-size:13px;line-height:1.8;margin-bottom:20px}
-    .card .btn{margin-top:auto}
     .note{background:var(--sage);padding:55px 0}
     .note-inner{display:grid;grid-template-columns:1fr 1fr;gap:10%;align-items:center}
     .note h2{font-family:"Playfair Display",Georgia,serif;font-size:clamp(32px,4vw,45px);font-weight:500;line-height:1.12;margin:13px 0}
@@ -67,6 +58,34 @@
     .foot img{width:185px;height:65px;object-fit:contain;filter:brightness(0) invert(1)}
     .foot p{font-size:10px;color:#c5c8c0;margin:0;letter-spacing:.04em}
     .float-wa{position:fixed;z-index:20;right:22px;bottom:22px;background:#253d2d;color:white;padding:15px 19px;box-shadow:0 8px 28px #0002;font-size:10px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+
+
+    .routine{padding:82px 0;background:#f7f6f2}
+    .routine-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+    .routine-card{background:#fbfaf7;border:1px solid #e3e1d9;display:flex;flex-direction:column;min-width:0}
+    .routine-photo{background:#fff;padding:12px;display:flex;align-items:center;justify-content:center;min-height:300px}
+    .routine-photo img{width:100%;height:265px;object-fit:contain;display:block}
+    .routine-info{padding:18px 18px 21px;border-top:1px solid #e9e7e0;flex:1}
+    .routine-info h3{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:25px;line-height:1.15;margin:9px 0 6px}
+    .routine-info p{font-size:11px;line-height:1.75;color:var(--muted);margin:0 0 17px}
+    .routine-info a{font-size:9px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;border-bottom:1px solid #687267;padding-bottom:5px}
+    @media(max-width:900px){.routine-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:520px){.routine{padding:60px 0}.routine-grid{gap:12px}.routine-photo{min-height:220px;padding:8px}.routine-photo img{height:195px}.routine-info{padding:14px 12px 17px}.routine-info h3{font-size:21px}}
+
+    .sun-edit{padding:82px 0 88px;background:#eeeee8;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+    .sun-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+    .sun-card{background:#fbfaf7;border:1px solid #e3e1d9;display:flex;flex-direction:column;min-width:0}
+    .sun-photo{background:#fff;padding:18px;display:flex;align-items:center;justify-content:center;min-height:300px}
+    .sun-photo img{width:100%;height:265px;object-fit:contain;display:block}
+    .sun-info{padding:18px 18px 21px;border-top:1px solid #e9e7e0}
+    .sun-brand{font-size:9px;letter-spacing:.17em;color:#7b8177;font-weight:700}
+    .sun-info h3{font-family:"Playfair Display",Georgia,serif;font-weight:500;font-size:23px;line-height:1.15;margin:9px 0 6px}
+    .sun-info p{font-size:11px;color:var(--muted);margin:0 0 17px}
+    .sun-info a{font-size:9px;font-weight:700;letter-spacing:.11em;text-transform:uppercase;border-bottom:1px solid #687267;padding-bottom:5px}
+    .sun-note{text-align:center;color:#81847c;font-size:10px;line-height:1.7;margin:22px auto 0;max-width:700px}
+    @media(max-width:900px){.sun-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+    @media(max-width:520px){.sun-edit{padding:60px 0}.sun-grid{gap:12px}.sun-photo{min-height:220px;padding:12px}.sun-photo img{height:195px}.sun-info{padding:14px 12px 17px}.sun-info h3{font-size:20px}}
+
     @media(max-width:760px){
       .wrap{width:min(100% - 32px,560px)}
       .nav{min-height:88px}
@@ -90,15 +109,30 @@
       .foot{align-items:flex-start;flex-direction:column}
       .float-wa{right:12px;bottom:12px;padding:13px 15px}
     }
+  
+    .location-section{background:#f0f1eb;padding:54px 0}
+    .location-inner{display:flex;align-items:center;justify-content:space-between;gap:28px}
+    .location-inner h2{font-family:Georgia,serif;font-size:clamp(28px,4vw,42px);font-weight:400;margin:10px 0}
+    .location-inner p{line-height:1.8;color:#626b61;margin:0}
+    .location-btn{white-space:nowrap}
+    @media(max-width:650px){.location-inner{align-items:flex-start;flex-direction:column}}
+
+  
+    .category-jumps{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:24px auto 0}
+    .category-jumps a{display:inline-flex;align-items:center;justify-content:center;border:1px solid #c9cbc2;background:#fff;padding:10px 15px;font-size:10px;font-weight:700;letter-spacing:.04em;transition:.2s}
+    .category-jumps a:hover{background:var(--green);border-color:var(--green);color:#fff}
+    .routine-card[id],.sun-card[id]{scroll-margin-top:24px}
+    @media(max-width:520px){.category-jumps{gap:7px}.category-jumps a{padding:9px 11px;font-size:9px}}
+
   </style>
 </head>
 <body>
   <div class="topline">Authentic beauty · Everyday essentials · Shop with confidence</div>
   <header>
     <div class="wrap nav">
-      <a class="logo" href="#" aria-label="Budget Mart & Beauty Hub home"><img src="budget-mart-logo.jpeg" alt="Budget Mart & Beauty Hub"></a>
+      <a class="logo" href="#" aria-label="Budget Mart & Beauty Hub home"><img src="assets/budget-mart-logo.jpeg" alt="Budget Mart & Beauty Hub"></a>
       <nav class="nav-right" aria-label="Main navigation">
-        <a href="#routine">Skincare edit</a>
+        <a href="#shop-categories">Shop categories</a>
         <a href="#about">About us</a>
         <a class="nav-btn" href="https://wa.me/message/UU6PP6IDHHCJI1" target="_blank" rel="noopener">Order on WhatsApp ↗</a>
       </nav>
@@ -116,10 +150,6 @@
           <a class="btn secondary" href="#routine">Explore skincare</a>
         </div>
       </div>
-      <div class="hero-image">
-        <img src="sunscreen.jpg" alt="Real sunscreen products featured in the skincare edit">
-        <div class="image-label">Daily care. Thoughtfully chosen.</div>
-      </div>
     </section>
 
     <section class="intro" id="about">
@@ -133,48 +163,63 @@
     <section class="routine" id="routine">
       <div class="wrap">
         <div class="section-head">
-          <div class="eyebrow">Explore the essentials</div>
-          <h2>Your everyday skincare routine</h2>
-          <p>Browse the product selections below. Message us on WhatsApp to confirm availability and place an order.</p>
+          <div class="eyebrow">The skincare edit</div>
+          <h2>Build your everyday routine.</h2>
+          <p>Explore thoughtfully selected essentials for each step. Message us to check availability and current prices.</p>
+          <nav class="category-jumps" id="shop-categories" aria-label="Shop skincare categories">
+            <a href="#cleanse">Cleansers</a>
+            <a href="#serums">Serums</a>
+            <a href="#moisturize">Moisturizers</a>
+            <a href="#sunscreen">Sunscreens</a>
+          </nav>
         </div>
-        <div class="cards">
-          <article class="card">
-            <div class="card-photo"><img src="cleanse.jpg" alt="CeraVe and La Roche-Posay cleanser products"></div>
-            <div class="card-copy">
-              <span class="step">STEP 01</span>
-              <h3>Cleanse</h3>
-              <p>Gentle cleansing options to help remove daily oil, sweat, dirt and sunscreen.</p>
-              <a class="btn" href="https://wa.me/message/UU6PP6IDHHCJI1" target="_blank" rel="noopener">Enquire on WhatsApp ↗</a>
-            </div>
+        <div class="routine-grid">
+          <article class="routine-card" id="cleanse">
+            <div class="routine-photo"><img src="assets/cleanse.jpg" alt="Real cleanser products from CeraVe and La Roche-Posay" loading="lazy"></div>
+            <div class="routine-info"><span class="sun-brand">STEP 01 · DAILY ESSENTIAL</span><h3>Cleanse</h3><p>Gentle cleansing options to remove daily oil, sweat, dirt and sunscreen.</p><a href="https://wa.me/message/UU6PP6IDHHCJI1" target="_blank" rel="noopener">Enquire on WhatsApp ↗</a></div>
           </article>
-          <article class="card">
-            <div class="card-photo"><img src="serums.jpg" alt="The Ordinary, Anua and brightening serum products"></div>
-            <div class="card-copy">
-              <span class="step">STEP 02</span>
-              <h3>Targeted serums</h3>
-              <p>Explore serum options for concerns such as uneven tone, visible dark spots and texture.</p>
-              <a class="btn" href="https://wa.me/message/UU6PP6IDHHCJI1" target="_blank" rel="noopener">Enquire on WhatsApp ↗</a>
-            </div>
+          <article class="routine-card" id="serums">
+            <div class="routine-photo"><img src="assets/serums.jpg" alt="Real serum products from The Ordinary, Anua and other skincare brands" loading="lazy"></div>
+            <div class="routine-info"><span class="sun-brand">STEP 02 · TARGETED CARE</span><h3>Serums</h3><p>Explore targeted formulas for concerns such as uneven tone, visible dark spots and texture.</p><a href="https://wa.me/message/UU6PP6IDHHCJI1" target="_blank" rel="noopener">Enquire on WhatsApp ↗</a></div>
           </article>
-          <article class="card">
-            <div class="card-photo"><img src="moisturize.jpg" alt="La Roche-Posay, COSRX and Dr. Althea moisturizers"></div>
-            <div class="card-copy">
-              <span class="step">STEP 03</span>
-              <h3>Moisturize</h3>
-              <p>Hydrating creams and lotions to support comfortable skin and a healthy moisture barrier.</p>
-              <a class="btn" href="https://wa.me/message/UU6PP6IDHHCJI1" target="_blank" rel="noopener">Enquire on WhatsApp ↗</a>
-            </div>
+          <article class="routine-card" id="moisturize">
+            <div class="routine-photo"><img src="assets/moisturize.jpg" alt="Real moisturizer products from La Roche-Posay, COSRX and Dr. Althea" loading="lazy"></div>
+            <div class="routine-info"><span class="sun-brand">STEP 03 · BARRIER SUPPORT</span><h3>Moisturize</h3><p>Hydrating creams and lotions to support comfortable skin and a healthy moisture barrier.</p><a href="https://wa.me/message/UU6PP6IDHHCJI1" target="_blank" rel="noopener">Enquire on WhatsApp ↗</a></div>
           </article>
-          <article class="card">
-            <div class="card-photo"><img src="sunscreen.jpg" alt="La Roche-Posay, Isntree and Bondi Sands sunscreens"></div>
-            <div class="card-copy">
-              <span class="step">STEP 04</span>
-              <h3>Protect</h3>
-              <p>Daily SPF options to help protect skin from UV damage and prevent uneven tone from worsening.</p>
-              <a class="btn" href="https://wa.me/message/UU6PP6IDHHCJI1" target="_blank" rel="noopener">Enquire on WhatsApp ↗</a>
-            </div>
+          <article class="routine-card" id="sunscreen">
+            <div class="routine-photo"><img src="assets/sunscreen.jpg" alt="Isntree and Bondi Sands sunscreen products" loading="lazy"></div>
+            <div class="routine-info"><span class="sun-brand">STEP 04 · DAILY PROTECTION</span><h3>Sunscreen</h3><p>Daily SPF options to help protect skin from UV damage and prevent uneven tone from worsening.</p><a href="https://wa.me/message/UU6PP6IDHHCJI1" target="_blank" rel="noopener">Enquire on WhatsApp ↗</a></div>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section class="sun-edit" id="sun-edit">
+      <div class="wrap">
+        <div class="section-head">
+          <div class="eyebrow">The sun protection edit</div>
+          <h2>Find your everyday SPF.</h2>
+          <p>A considered selection of popular face sunscreens. Message us to check availability and current prices.</p>
+        </div>
+        <div class="sun-grid">
+          <article class="sun-card">
+            <div class="sun-photo"><img src="assets/beauty-of-joseon-relief-sun.webp" alt="Beauty of Joseon Relief Sun SPF50+ product photograph" loading="lazy"></div>
+            <div class="sun-info"><span class="sun-brand">BEAUTY OF JOSEON</span><h3>Relief Sun SPF50+</h3><p>Rice + Niacinamide</p><a href="https://wa.me/message/UU6PP6IDHHCJI1" target="_blank" rel="noopener">Enquire on WhatsApp ↗</a></div>
+          </article>
+          <article class="sun-card">
+            <div class="sun-photo"><img src="assets/skin1004-hyalu-cica-sun-serum.webp" alt="SKIN1004 Hyalu-Cica Water-Fit Sun Serum product photograph" loading="lazy"></div>
+            <div class="sun-info"><span class="sun-brand">SKIN1004</span><h3>Hyalu-Cica Water-Fit</h3><p>Sun Serum · SPF50+ PA++++</p><a href="https://wa.me/message/UU6PP6IDHHCJI1" target="_blank" rel="noopener">Enquire on WhatsApp ↗</a></div>
+          </article>
+          <article class="sun-card">
+            <div class="sun-photo"><img src="assets/round-lab-birch-juice.webp" alt="Round Lab Birch Juice Moisturizing Sunscreen product photograph" loading="lazy"></div>
+            <div class="sun-info"><span class="sun-brand">ROUND LAB</span><h3>Birch Juice Sunscreen</h3><p>Moisturizing · SPF50+ PA++++</p><a href="https://wa.me/message/UU6PP6IDHHCJI1" target="_blank" rel="noopener">Enquire on WhatsApp ↗</a></div>
+          </article>
+          <article class="sun-card">
+            <div class="sun-photo"><img src="assets/cosrx-aloe-soothing-sun-cream.webp" alt="COSRX Aloe Soothing Sun Cream product photograph" loading="lazy"></div>
+            <div class="sun-info"><span class="sun-brand">COSRX</span><h3>Aloe Soothing Sun Cream</h3><p>SPF50+ PA+++</p><a href="https://wa.me/message/UU6PP6IDHHCJI1" target="_blank" rel="noopener">Enquire on WhatsApp ↗</a></div>
+          </article>
+        </div>
+        <div class="sun-note">Product availability and prices are confirmed by WhatsApp enquiry. Product photographs are illustrative; packaging may vary by market.</div>
       </div>
     </section>
 
@@ -194,6 +239,18 @@
       </div>
     </section>
 
+
+    <section class="location-section">
+      <div class="wrap location-inner">
+        <div>
+          <div class="eyebrow">Come visit us</div>
+          <h2>Find Budget Mart &amp; Beauty Hub</h2>
+          <p>Ujemen, Ekpoma, Edo State, Nigeria<br>Opposite Club Pave</p>
+        </div>
+        <a class="btn location-btn" href="https://www.google.com/maps/search/?api=1&query=Budget+Mart+%26+Beauty+Hub%2C+Ujemen%2C+Ekpoma%2C+Edo+State%2C+Nigeria" target="_blank" rel="noopener">Get directions ↗</a>
+      </div>
+    </section>
+
     <section class="closing">
       <div class="wrap">
         <div class="eyebrow">Ready when you are</div>
@@ -206,7 +263,7 @@
 
   <footer>
     <div class="wrap foot">
-      <img src="budget-mart-logo.jpeg" alt="Budget Mart & Beauty Hub">
+      <img src="assets/budget-mart-logo.jpeg" alt="Budget Mart & Beauty Hub">
       <p>© Budget Mart & Beauty Hub · Authentic beauty. Everyday essentials.</p>
     </div>
   </footer>
