@@ -1,16 +1,7 @@
-BUDGET MART & BEAUTY HUB — WHATSAPP SKINCARE LANDING PAGE
+BUDGET MART & BEAUTY HUB WEBSITE UPDATE
 
-Upload these files to the ROOT of your GitHub repository:
-- index.html
-- budget-mart-logo.jpeg
-- cleanse.jpg
-- serums.jpg
-- moisturize.jpg
-- sunscreen.jpg
+Upload ALL files in this folder to the ROOT of your GitHub repository (main branch), replacing files with the same names. Do not upload this ZIP itself.
 
-Keep all files together in the repository root so the photos load.
-All order and enquiry links open your WhatsApp:
-https://wa.me/message/UU6PP6IDHHCJI1
+Required files include index.html, budget-mart-logo.jpeg, cleanse.jpg, serums.jpg, moisturize.jpg, sunscreen.jpg, and the four .webp sunscreen product photos.
 
-Customers should message to confirm current stock and prices.
-GitHub Pages: Deploy from a branch → main → /(root).
+All image paths in index.html now point to the repository root, matching this upload package.
